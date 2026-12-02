@@ -1,45 +1,17 @@
-const SubtotalVenta = (precioProducto, cantidad) => {
-    return precioProducto * cantidad;
-};
+const USUARIO_CAJA = "caja_mateo";
+const CLAVE_CAJA = "mateo520fr";
+const MAX_INTENTOS = 3;
 
-const DevueltaCliente = (pagoCliente, totalVenta) => {
-    return pagoCliente - totalVenta;
-};
+const PRECIO_CAFE = 3500;
+const PRECIO_CAPUCHINO = 5000;
+const PRECIO_PAN = 2500;
+const IMPOCONSUMO = 0.08;
 
-function CajeroCafeteria() {
-    const CajeroAutorizado = "mateo";
-    const Clave_autorizada = "mate520fr";
-    const IntentosMaximos = 3;
+let totalVentasDia = 0;
+
+function ValidarAccesoCaja (){
 
     let intentos = 0;
+    let AccesoConcedido = false;
 
-
-    while (intentos < IntentosMaximos) {
-        let usuarioIngresado = prompt("  Ingrese su usuario: ");
-        let claveIngresada = prompt(" Ingrese su contraseña: ");
-    }
-
-
-    if (
-        usuarioIngresado !== null &&
-        claveIngresada !== null &&
-        usuarioIngresado === CajeroAutorizado &&
-        claveIngresada === Clave_autorizada
-    ) {
-        console.log("✅ Acceso concedido. Bienvenido, " + CAJERO_AUTORIZADO);
-        return true;
-    } else {
-        intentos++;
-        let intentosRestantes = MAX_INTENTOS - intentos;
-
-        if (intentosRestantes > 0) {
-            console.log(" Datos incorrectos. Te quedan " + intentosRestantes + " intento(s).");
-        } else {
-            console.log(" Caja bloqueada. Agotaste los 3 intentos.");
-        }
-    }
 }
-
-return false;
-
-
